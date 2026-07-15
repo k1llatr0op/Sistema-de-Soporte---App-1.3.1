@@ -176,15 +176,17 @@
                     <div>
                         <label>Fecha reporte a proveedor</label>
                         <input type="date" name="fecha_reporte_proveedor"
-                            value="<%= hijo?.fecha_reporte_proveedor || '' %>" disabled>
+                            value="<%= (hijo?.fecha_reporte_proveedor || '').toISOString ? hijo?.fecha_reporte_proveedor?.toISOString().slice(0,10) : hijo?.fecha_reporte_proveedor || '' %>" disabled>
                     </div>
                     <div>
                         <label>Fecha de envío</label>
-                        <input type="date" name="fecha_envio" value="<%= hijo?.fecha_envio || '' %>" disabled>
+                        <input type="date" name="fecha_envio"
+                            value="<%= (hijo?.fecha_envio || '').toISOString ? hijo?.fecha_envio?.toISOString().slice(0,10) : hijo?.fecha_envio || '' %>" disabled>
                     </div>
                     <div>
                         <label>Fecha de recepción</label>
-                        <input type="date" name="fecha_recepcion" value="<%= hijo?.fecha_recepcion || '' %>" disabled>
+                        <input type="date" name="fecha_recepcion"
+                            value="<%= (hijo?.fecha_recepcion || '').toISOString ? hijo?.fecha_recepcion?.toISOString().slice(0,10) : hijo?.fecha_recepcion || '' %>" disabled>
                     </div>
 
                     <div>
